@@ -41,3 +41,18 @@ The analysis is descriptive. It does not establish causality, measure current co
 ## Public-data and privacy statement
 
 This repository contains no private organisational information, beneficiary information or personally identifiable data. The analysis is based only on the Kaggle files listed in [`data_source.md`](data_source.md).
+
+## WASH project
+
+The first thematic project analyses Kenya WASH access using only the public Kaggle [Global WASH Access: Sanitation, Water, and Hygiene](https://www.kaggle.com/datasets/shreyasur965/clean-water-and-sanitation) dataset.
+
+- [WASH visual report](outputs/wash/index.html)
+- [WASH analysis report](outputs/wash/analysis_report.md)
+- [WASH learning brief](portfolio/learning-brief-kaggle-wash.md)
+- [WASH data-quality note](portfolio/data-quality-note-kaggle-wash.md)
+- [WASH quality checks](outputs/wash/data_quality_checks.csv)
+- [WASH cleaned Kenya data](data_clean/wash/kenya_wash_clean.csv)
+- [WASH R analysis script](scripts/02_kaggle_wash_analysis.R)
+- [WASH LinkedIn post draft](outputs/linkedin-post-kaggle-wash.md)
+
+The WASH source is national and regional rather than subnational. The project documents that it cannot identify ASAL counties or support direct geographic targeting without an authorised subnational source.

@@ -1,0 +1,7 @@
+Column Descriptors: 
+Entity: Likely represents the name of the country or region.
+Code: Probably a country or region code (e.g., ISO 3166-1 alpha-3 codes).
+Year: The year for which the data is recorded.
+Share of the population using safely managed sanitation services: This column likely contains percentage values representing the proportion of the population with access to safely managed sanitation services.
+Share of the population using safely managed drinking water services: This column likely contains percentage values representing the proportion of the population with access to safely managed drinking water services.
+Share of the population with access to a handwashing facility with soap and water at home (basic hygiene service) - Residence: Total: This column likely contains percentage values representing the proportion of the total population with access to basic handwashing facilities at home.

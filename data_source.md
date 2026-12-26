@@ -44,3 +44,15 @@ The Kaggle page lists the dataset licence as **Other (specified in description)*
 ## Date of access
 
 The dataset was downloaded from Kaggle on 26 December 2026 for this reproducible portfolio project.
+
+## WASH project source
+
+**Global WASH Access: Sanitation, Water, and Hygiene**
+
+Kaggle page: <https://www.kaggle.com/datasets/shreyasur965/clean-water-and-sanitation>
+
+Kaggle dataset reference: `shreyasur965/clean-water-and-sanitation`
+
+The WASH project uses the distributed `clean_water_and_sanitation.csv` and `clean_water_and_sanitation_column_descriptors.txt` files. The Kaggle page lists the licence as **CC0: Public Domain**. The raw files are preserved unchanged in `data_raw/wash/`; the base-R pipeline is `scripts/02_kaggle_wash_analysis.R` and the project outputs are under `data_clean/wash/` and `outputs/wash/`.
+
+The source is national and regional rather than subnational. The project therefore does not claim to measure ASAL counties and records that limitation in its learning brief and data-quality note.
