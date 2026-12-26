@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Kenya county poverty analysis</title>
+<style>body{font-family:Arial,sans-serif;max-width:1000px;margin:40px auto;padding:0 20px;color:#24343b;line-height:1.55}h1,h2{color:#1b5e73}img{max-width:100%;height:auto;border:1px solid #ddd;margin:10px 0 25px}code{background:#eef3f4;padding:2px 4px}li{margin:8px 0}</style></head><body>
+<h1>Kenya county poverty analysis</h1>
+<p>This public report uses only the four CSV files from the Kaggle dataset <a href='https://www.kaggle.com/datasets/doyouevendata/kenya-poverty-metrics-by-district'>Kenya Poverty Metrics by District</a>.</p>
+<h2>Key results</h2><p>The mean overall poverty headcount rate across the analysed counties is <strong>40.6%</strong>. The mean food-poverty rate is <strong>35.4%</strong>, and the mean extreme-poverty rate is <strong>10.6%</strong>.</p>
+<p>Overall poverty and food poverty have a Pearson correlation of <strong>0.91</strong>. This is a descriptive association, not a causal estimate.</p>
+<h2>Visualisations</h2>
+<img src='../outputs/01_overall_poverty_ranked.png' alt='Overall poverty rate by county'>
+<img src='../outputs/02_overall_vs_food_poverty.png' alt='Overall poverty compared with food poverty'>
+<img src='../outputs/03_poverty_vs_credit_seeking.png' alt='Overall poverty compared with credit-seeking rate'>
+<h2>Reproducibility</h2><p>Run <code>Rscript scripts/01_kaggle_kenya_poverty_analysis.R</code> from the repository root. The script uses base R only and regenerates the cleaned dataset, quality checks, tables, visualisations and this report.</p>
+<p><a href='../outputs/analysis_report.md'>Read the full analysis report</a> · <a href='../data_source.md'>Read the data-source note</a></p>
+</body></html>
