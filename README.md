@@ -1,58 +1,69 @@
-# Kenya poverty analysis — reproducible R portfolio
+# Dennis Bosire Asuma | MEARL data portfolio
 
-This project analyses county-level poverty and credit-access metrics for Kenya using **only the public Kaggle dataset** [Kenya Poverty Metrics by District](https://www.kaggle.com/datasets/doyouevendata/kenya-poverty-metrics-by-district).
+[![R](https://img.shields.io/badge/analysis-R-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![Kaggle-only](https://img.shields.io/badge/data-Kaggle--only-20BEFF?logo=kaggle&logoColor=white)](data_source.md)
+[![Reproducible](https://img.shields.io/badge/workflows-reproducible-2E8B57)](scripts/)
+[![GitHub Pages](https://img.shields.io/badge/live-GitHub%20Pages-222?logo=github)](https://bossire.github.io/Dennis_Portofolio/)
 
-The project is designed as a transparent data-analysis portfolio: anyone can inspect the raw files, read the cleaning decisions, run the R script and reproduce the tables, findings and visualisations.
+A public portfolio of reproducible R analyses for monitoring, evaluation, accountability, research and learning in development and humanitarian settings.
 
-## Project question
+**Portfolio owner:** Dennis Bosire Asuma
 
-How do overall poverty, food poverty, extreme poverty and credit-seeking patterns vary across Kenyan counties in the Kaggle dataset, and what should a development or MEARL team consider when using these indicators for prioritisation?
+**Working approach:** clean data carefully, test its quality, explain what it can support, and make the full workflow inspectable.
 
-## Outputs
+[View the live portfolio](https://bossire.github.io/Dennis_Portofolio/) · [Read the source note](data_source.md)
 
-- [Analysis report](outputs/analysis_report.md)
-- [HTML visual report](outputs/index.html)
-- [Learning brief](portfolio/learning-brief-kaggle-poverty.md)
-- [Data-quality note](portfolio/data-quality-note-kaggle-poverty.md)
-- [Data-quality checks](outputs/data_quality_checks.csv)
-- [Cleaned county-level data](data_clean/kenya_county_poverty_clean.csv)
-- [R analysis script](scripts/01_kaggle_kenya_poverty_analysis.R)
-- [Data-source and provenance note](data_source.md)
-- [LinkedIn post: Kenya poverty analysis](outputs/linkedin-post-kenya-poverty-analysis.md)
+## Featured projects
 
-## Reproduce the project
+### Kenya county poverty analysis
 
-From the repository root, run:
+A county-level analysis of overall poverty, food poverty, extreme poverty and credit-seeking patterns using the public Kaggle **Kenya Poverty Metrics by District** dataset.
+
+**Portfolio outputs:** [visual report](outputs/index.html) · [analysis report](outputs/analysis_report.md) · [learning brief](portfolio/learning-brief-kaggle-poverty.md) · [data-quality note](portfolio/data-quality-note-kaggle-poverty.md) · [cleaned data](data_clean/kenya_county_poverty_clean.csv)
+
+**Reproduction:** `Rscript scripts/01_kaggle_kenya_poverty_analysis.R`
+
+![Overall poverty headcount rate by county](outputs/01_overall_poverty_ranked.png)
+
+### Kenya WASH access
+
+A national trend analysis using the public Kaggle **Global WASH Access: Sanitation, Water, and Hygiene** dataset. The project documents the evidence gap clearly: the extract does not identify ASAL counties, and Kenya has no drinking-water observations in the file.
+
+**Portfolio outputs:** [visual report](outputs/wash/index.html) · [analysis report](outputs/wash/analysis_report.md) · [learning brief](portfolio/learning-brief-kaggle-wash.md) · [data-quality note](portfolio/data-quality-note-kaggle-wash.md) · [cleaned data](data_clean/wash/kenya_wash_clean.csv)
+
+**Reproduction:** `Rscript scripts/02_kaggle_wash_analysis.R`
+
+![Kenya WASH service indicator trends](outputs/wash/01_kenya_wash_trends.png)
+
+## What every project contains
+
+- Public Kaggle source files or documented download instructions
+- Base-R cleaning and transformation code
+- Explicit quality checks for duplicates, missingness, ranges and scope
+- Reproducible tables and visualisations
+- A short development or humanitarian learning brief
+- A data-quality note that records limitations and interpretation boundaries
+
+## Publication sequence
+
+The portfolio is being developed in a weekly Monday sequence at 09:00 EAT. The public queue records the order and status of WASH, RMNCH, ECDE, governance, climate/agriculture/food security, health policy and the existing poverty analysis refinement.
+
+
+## Reproduce locally
+
+Clone the repository, install R, then run the project script from the repository root:
 
 ```bash
 Rscript scripts/01_kaggle_kenya_poverty_analysis.R
+Rscript scripts/02_kaggle_wash_analysis.R
 ```
 
-The script uses base R only. It reads the four CSV files in `data_raw/`, removes non-county aggregate rows, standardises numeric fields, joins the poverty and credit tables, runs quality checks, writes a cleaned dataset and produces the report tables and PNG visualisations in `outputs/`.
+Both workflows use base R. They read only the raw Kaggle files stored under `data_raw/` and write cleaned data, quality checks, reports and PNG visualisations to the repository.
 
-## Data-quality approach
+## Data and privacy statement
 
-The pipeline checks the number of county records, duplicate county rows and missing values after the join. It also documents the decision to exclude national, residence-type and household-head aggregates from a county-level analysis.
+This repository uses public Kaggle data only. It contains no private organisational data, beneficiary information or personally identifiable data. The provenance and scope of each source are documented in [`data_source.md`](data_source.md).
 
-## Interpretation
+## Contact and professional focus
 
-The analysis is descriptive. It does not establish causality, measure current conditions or replace a current needs assessment. The project treats county rankings as a starting point for programme questions, not as a complete targeting decision.
-
-## Public-data and privacy statement
-
-This repository contains no private organisational information, beneficiary information or personally identifiable data. The analysis is based only on the Kaggle files listed in [`data_source.md`](data_source.md).
-
-## WASH project
-
-The first thematic project analyses Kenya WASH access using only the public Kaggle [Global WASH Access: Sanitation, Water, and Hygiene](https://www.kaggle.com/datasets/shreyasur965/clean-water-and-sanitation) dataset.
-
-- [WASH visual report](outputs/wash/index.html)
-- [WASH analysis report](outputs/wash/analysis_report.md)
-- [WASH learning brief](portfolio/learning-brief-kaggle-wash.md)
-- [WASH data-quality note](portfolio/data-quality-note-kaggle-wash.md)
-- [WASH quality checks](outputs/wash/data_quality_checks.csv)
-- [WASH cleaned Kenya data](data_clean/wash/kenya_wash_clean.csv)
-- [WASH R analysis script](scripts/02_kaggle_wash_analysis.R)
-- [WASH LinkedIn post draft](outputs/linkedin-post-kaggle-wash.md)
-
-The WASH source is national and regional rather than subnational. The project documents that it cannot identify ASAL counties or support direct geographic targeting without an authorised subnational source.
+Dennis is building practical evidence skills for MEARL, data analysis, data quality and learning roles in the development and humanitarian sector.
