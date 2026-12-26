@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenya county poverty analysis | Dennis Bosire Asuma</title>
+  <style>
+    :root { --ink:#24343b; --blue:#1b5e73; --orange:#c45a2a; --pale:#eef3f4; }
+    body { font-family: Arial, sans-serif; max-width: 1080px; margin: 0 auto; padding: 32px 22px 56px; color: var(--ink); line-height: 1.55; }
+    h1, h2 { color: var(--blue); line-height: 1.2; }
+    h1 { font-size: 2.25rem; margin-bottom: 8px; }
+    h2 { margin-top: 34px; }
+    .lede { font-size: 1.12rem; max-width: 850px; }
+    .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:24px 0; }
+    .card { background:var(--pale); padding:18px; border-radius:8px; }
+    .card strong { display:block; font-size:1.55rem; color:var(--blue); }
+    a { color:var(--blue); }
+    img { max-width:100%; height:auto; border:1px solid #d8e0e2; margin:8px 0 22px; }
+    code { background:#f1f1f1; padding:2px 5px; border-radius:3px; }
+    .links li { margin:9px 0; }
+    footer { margin-top:42px; border-top:1px solid #d8e0e2; padding-top:18px; font-size:.92rem; }
+  </style>
+</head>
+<body>
+  <h1>Kenya county poverty analysis</h1>
+  <p class="lede">A reproducible R portfolio project using only the public Kaggle dataset <a href="https://www.kaggle.com/datasets/doyouevendata/kenya-poverty-metrics-by-district">Kenya Poverty Metrics by District</a>.</p>
+
+  <div class="card-grid">
+    <div class="card"><strong>47</strong>county records analysed</div>
+    <div class="card"><strong>0</strong>duplicate county rows</div>
+    <div class="card"><strong>0</strong>missing values after joining</div>
+    <div class="card"><strong>40.6%</strong>mean overall poverty rate</div>
+  </div>
+
+  <h2>Project question</h2>
+  <p>How do overall poverty, food poverty, extreme poverty and credit-seeking patterns vary across Kenyan counties in the Kaggle dataset, and what should a development or MEARL team consider when using these indicators for prioritisation?</p>
+
+  <h2>Key findings</h2>
+  <p>The five highest overall poverty headcount rates are reported for Turkana (79.4%), Mandera (77.6%), Samburu (75.8%), Busia (69.3%) and Garissa (65.5%). The five lowest are Nairobi City (16.7%), Nyeri (19.3%), Meru (19.4%), Kirinyaga (20.0%) and Narok (22.6%).</p>
+  <p>Overall and food poverty have a Pearson correlation of 0.91 in the county table. The correlation between overall poverty and the share of households that sought credit is -0.41. These are descriptive associations, not causal estimates.</p>
+
+  <h2>Visualisations</h2>
+  <img src="outputs/01_overall_poverty_ranked.png" alt="Overall poverty headcount rate by county">
+  <img src="outputs/02_overall_vs_food_poverty.png" alt="Overall poverty compared with food poverty">
+  <img src="outputs/03_poverty_vs_credit_seeking.png" alt="Overall poverty compared with credit-seeking rate">
+
+  <h2>Portfolio documents</h2>
+  <ul class="links">
+    <li><a href="outputs/analysis_report.md">Full analysis report</a></li>
+    <li><a href="portfolio/learning-brief-kaggle-poverty.md">Learning brief: using poverty evidence to guide development decisions</a></li>
+    <li><a href="portfolio/data-quality-note-kaggle-poverty.md">Data-quality note</a></li>
+    <li><a href="data_source.md">Data source and provenance</a></li>
+    <li><a href="scripts/01_kaggle_kenya_poverty_analysis.R">Reproducible R script</a></li>
+    <li><a href="data_clean/kenya_county_poverty_clean.csv">Cleaned county-level data</a></li>
+  </ul>
+
+  <h2>Reproduce the project</h2>
+  <p>Clone the repository and run <code>Rscript scripts/01_kaggle_kenya_poverty_analysis.R</code>. The base-R script reads the four raw Kaggle CSVs, cleans and joins them, runs quality checks and regenerates the tables, report and visualisations.</p>
+
+  <footer>Analysis by Dennis Bosire Asuma. The dataset is historical and cross-sectional; the results are not a current needs assessment.</footer>
+</body>
+</html>
