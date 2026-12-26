@@ -12,6 +12,8 @@ How do overall poverty, food poverty, extreme poverty and credit-seeking pattern
 
 - [Analysis report](outputs/analysis_report.md)
 - [HTML visual report](outputs/index.html)
+- [Learning brief](portfolio/learning-brief-kaggle-poverty.md)
+- [Data-quality note](portfolio/data-quality-note-kaggle-poverty.md)
 - [Data-quality checks](outputs/data_quality_checks.csv)
 - [Cleaned county-level data](data_clean/kenya_county_poverty_clean.csv)
 - [R analysis script](scripts/01_kaggle_kenya_poverty_analysis.R)
