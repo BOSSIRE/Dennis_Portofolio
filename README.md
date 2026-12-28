@@ -35,6 +35,16 @@ A national trend analysis using the public Kaggle **Global WASH Access: Sanitati
 
 ![Kenya WASH service indicator trends](outputs/wash/01_kenya_wash_trends.png)
 
+### RMNCH maternal mortality
+
+A global maternal mortality analysis using the public Kaggle **Maternal Mortality Dataset**. The project compares Kenya with the Sub-Saharan Africa median and describes differences across broad UNDP regions and human-development groups.
+
+**Portfolio outputs:** [visual report](outputs/rmnch/index.html) · [analysis report](outputs/rmnch/analysis_report.md) · [learning brief](portfolio/learning-brief-kaggle-rmnch.md) · [data-quality note](portfolio/data-quality-note-kaggle-rmnch.md) · [cleaned data](data_clean/rmnch/rmnch_maternal_mortality_long_clean.csv)
+
+**Reproduction:** `Rscript scripts/03_kaggle_rmnch_analysis.R`
+
+![Kenya maternal mortality ratio compared with the SSA median](outputs/rmnch/01_kenya_vs_ssa_mmr_trend.png)
+
 ## What every project contains
 
 - Public Kaggle source files or documented download instructions
@@ -56,6 +66,7 @@ Clone the repository, install R, then run the project script from the repository
 ```bash
 Rscript scripts/01_kaggle_kenya_poverty_analysis.R
 Rscript scripts/02_kaggle_wash_analysis.R
+Rscript scripts/03_kaggle_rmnch_analysis.R
 ```
 
 Both workflows use base R. They read only the raw Kaggle files stored under `data_raw/` and write cleaned data, quality checks, reports and PNG visualisations to the repository.

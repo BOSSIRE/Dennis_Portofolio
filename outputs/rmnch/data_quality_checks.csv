@@ -1,0 +1,13 @@
+"check","value"
+"raw_rows",195
+"raw_columns",39
+"year_columns",32
+"long_rows",6240
+"unique_iso3",195
+"duplicate_country_year_rows",0
+"min_year",1990
+"max_year",2021
+"missing_mmr_values",352
+"negative_mmr_values",0
+"missing_country_values",0
+"missing_region_values",1408

@@ -56,3 +56,15 @@ Kaggle dataset reference: `shreyasur965/clean-water-and-sanitation`
 The WASH project uses the distributed `clean_water_and_sanitation.csv` and `clean_water_and_sanitation_column_descriptors.txt` files. The Kaggle page lists the licence as **CC0: Public Domain**. The raw files are preserved unchanged in `data_raw/wash/`; the base-R pipeline is `scripts/02_kaggle_wash_analysis.R` and the project outputs are under `data_clean/wash/` and `outputs/wash/`.
 
 The source is national and regional rather than subnational. The project therefore does not claim to measure ASAL counties and records that limitation in its learning brief and data-quality note.
+
+## RMNCH project source
+
+**Maternal Mortality Dataset**
+
+Kaggle page: <https://www.kaggle.com/datasets/iamsouravbanerjee/maternal-mortality-dataset>
+
+Kaggle dataset reference: `iamsouravbanerjee/maternal-mortality-dataset`
+
+The RMNCH project uses the distributed `Maternal Mortality.csv` file. The Kaggle description states that the source falls under the Creative Commons Attribution 3.0 IGO licence and lists the licence as other, specified in the description. The raw file is preserved unchanged in `data_raw/rmnch/`; the base-R pipeline is `scripts/03_kaggle_rmnch_analysis.R` and project outputs are under `data_clean/rmnch/` and `outputs/rmnch/`.
+
+The source contains country or territory metadata and maternal mortality ratio values from 1990 to 2021. It does not provide subnational RMNCH outcomes or direct newborn and child-health indicators.

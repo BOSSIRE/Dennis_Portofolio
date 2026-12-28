@@ -1,0 +1,185 @@
+"country","iso3","continent","undp_region","human_development_group","mmr"
+"South Sudan","SSD","Africa","SSA","Low",1150
+"Chad","TCD","Africa","SSA","Low",1140
+"Sierra Leone","SLE","Africa","SSA","Low",1120
+"Nigeria","NGA","Africa","SSA","Low",917
+"Central African Republic","CAF","Africa","SSA","Low",829
+"Somalia","SOM","Africa","AS",,829
+"Mauritania","MRT","Africa","SSA","Medium",766
+"Guinea-Bissau","GNB","Africa","SSA","Low",667
+"Liberia","LBR","Africa","SSA","Low",661
+"Afghanistan","AFG","Asia","SA","Low",638
+"Ivory Coast","CIV","Africa","SSA","Medium",617
+"Gambia","GMB","Africa","SSA","Low",597
+"Guinea","GIN","Africa","SSA","Low",576
+"Mali","MLI","Africa","SSA","Low",562
+"Burundi","BDI","Africa","SSA","Low",548
+"Lesotho","LSO","Africa","SSA","Low",544
+"Cameroon","CMR","Africa","SSA","Medium",529
+"Tanzania","TZA","Africa","SSA","Low",524
+"Niger","NER","Africa","SSA","Low",509
+"Eritrea","ERI","Africa","SSA","Low",480
+"Haiti","HTI","America","LAC","Low",480
+"The Democratic Republic of the Congo","COD","Africa","SSA","Low",473
+"Zimbabwe","ZWE","Africa","SSA","Medium",458
+"Eswatini","SWZ","Africa","SSA","Medium",437
+"Ethiopia","ETH","Africa","SSA","Low",401
+"Benin","BEN","Africa","SSA","Low",397
+"Togo","TGO","Africa","SSA","Low",396
+"Congo","COG","Africa","SSA","Medium",378
+"Uganda","UGA","Africa","SSA","Low",375
+"Malawi","MWI","Africa","SSA","Low",349
+"Kenya","KEN","Africa","SSA","Medium",342
+"Madagascar","MDG","Africa","SSA","Low",335
+"Burkina Faso","BFA","Africa","SSA","Low",320
+"Senegal","SEN","Africa","SSA","Low",315
+"Ghana","GHA","Africa","SSA","Medium",308
+"Equatorial Guinea","GNQ","Africa","SSA","Medium",301
+"Sudan","SDN","Africa","AS","Low",295
+"Mozambique","MOZ","Africa","SSA","Low",289
+"Comoros","COM","Africa","SSA","Medium",273
+"Gabon","GAB","Africa","SSA","High",252
+"Myanmar","MMR","Asia","EAP","Medium",250
+"Djibouti","DJI","Africa","AS","Low",248
+"Rwanda","RWA","Africa","SSA","Low",248
+"Angola","AGO","Africa","SSA","Medium",241
+"Zambia","ZMB","Africa","SSA","Medium",213
+"Namibia","NAM","Africa","SSA","Medium",195
+"Nepal","NPL","Asia","SA","Medium",186
+"Lao","LAO","Asia","EAP","Medium",185
+"Bhutan","BTN","Asia","SA","Medium",183
+"Indonesia","IDN","Asia","EAP","High",177
+"Bangladesh","BGD","Asia","SA","Medium",173
+"Guyana","GUY","America","LAC","High",169
+"Yemen","YEM","Asia","AS","Low",164
+"Cambodia","KHM","Asia","EAP","Medium",160
+"Bolivia","BOL","America","LAC","Medium",155
+"Papua New Guinea","PNG","Oceania","EAP","Medium",145
+"Botswana","BWA","Africa","SSA","Medium",144
+"Timor-Leste","TLS","Asia","EAP","Medium",142
+"Pakistan","PAK","Asia","SA","Low",140
+"India","IND","Asia","SA","Medium",133
+"Sao Tome and Principe","STP","Africa","SSA","Medium",130
+"Venezuela","VEN","America","LAC","Medium",125
+"Philippines","PHL","Asia","EAP","Medium",121
+"Suriname","SUR","America","LAC","High",120
+"South Africa","ZAF","Africa","SSA","High",119
+"Saint Lucia","LCA","America","LAC","High",117
+"Algeria","DZA","Africa","AS","High",112
+"Solomon Islands","SLB","Oceania","EAP","Medium",104
+"Nicaragua","NIC","America","LAC","Medium",98
+"Dominican Republic","DOM","America","LAC","High",95
+"Guatemala","GTM","America","LAC","Medium",95
+"Kiribati","KIR","Oceania","EAP","Medium",92
+"North Korea","PRK","Asia","EAP",,89
+"Micronesia","FSM","Oceania","EAP","Medium",88
+"Peru","PER","America","LAC","High",88
+"Paraguay","PRY","America","LAC","High",84
+"Colombia","COL","America","LAC","High",83
+"Jamaica","JAM","America","LAC","High",80
+"Iraq","IRQ","Asia","AS","Medium",79
+"Libya","LBY","Africa","AS","High",72
+"Vanuatu","VUT","Oceania","EAP","Medium",72
+"Bahamas","BHS","America","LAC","Very High",70
+"Morocco","MAR","Africa","AS","Medium",70
+"Saint Vincent and the Grenadines","VCT","America","LAC","High",68
+"Trinidad and Tobago","TTO","America","LAC","Very High",67
+"Honduras","HND","America","LAC","Medium",65
+"Mauritius","MUS","Africa","SSA","Very High",61
+"Brazil","BRA","America","LAC","High",60
+"Kyrgyzstan","KGZ","Asia","ECA","Medium",60
+"Ecuador","ECU","America","LAC","High",59
+"Cabo Verde","CPV","Africa","SSA","Medium",58
+"Maldives","MDV","Asia","SA","High",53
+"Seychelles","SYC","Africa","SSA","High",53
+"Panama","PAN","America","LAC","Very High",52
+"Tonga","TON","Oceania","EAP","High",52
+"Jordan","JOR","Asia","AS","High",46
+"El Salvador","SLV","America","LAC","Medium",46
+"Mongolia","MNG","Asia","EAP","High",45
+"Tunisia","TUN","Africa","AS","High",43
+"Viet Nam","VNM","Asia","EAP","High",43
+"Samoa","WSM","Oceania","EAP","High",43
+"Antigua and Barbuda","ATG","America","LAC","High",42
+"Argentina","ARG","America","LAC","Very High",39
+"Egypt","EGY","Africa","AS","High",37
+"Thailand","THA","Asia","EAP","Very High",37
+"Belize","BLZ","America","LAC","Medium",36
+"Cuba","CUB","America","LAC","High",36
+"Sri Lanka","LKA","Asia","SA","High",36
+"Fiji","FJI","Oceania","EAP","High",34
+"Mexico","MEX","America","LAC","High",33
+"Brunei","BRN","Asia","EAP","Very High",31
+"Syrian Arab Republic","SYR","Asia","AS","Medium",31
+"China","CHN","Asia","EAP","High",29
+"Lebanon","LBN","Asia","AS","High",29
+"Malaysia","MYS","Asia","EAP","Very High",29
+"Uzbekistan","UZB","Asia","ECA","High",29
+"Barbados","BRB","America","LAC","High",27
+"Costa Rica","CRI","America","LAC","Very High",27
+"Palestine, State of","PSE","Asia","AS","High",27
+"Armenia","ARM","Asia","ECA","High",26
+"Azerbaijan","AZE","Asia","ECA","High",26
+"Georgia","GEO","Asia","ECA","Very High",25
+"Grenada","GRD","America","LAC","High",25
+"Latvia","LVA","Europe",,"Very High",19
+"Moldova","MDA","Europe","ECA","High",19
+"Oman","OMN","Asia","AS","Very High",19
+"Romania","ROU","Europe",,"Very High",19
+"Ukraine","UKR","Europe","ECA","High",19
+"United States","USA","America",,"Very High",19
+"Russian Federation","RUS","Europe",,"Very High",17
+"Saudi Arabia","SAU","Asia","AS","Very High",17
+"Tajikistan","TJK","Asia","ECA","Medium",17
+"Turkey","TUR","Asia","ECA","Very High",17
+"Uruguay","URY","America","LAC","Very High",17
+"Iran","IRN","Asia","SA","High",16
+"Albania","ALB","Europe","ECA","High",15
+"Bahrain","BHR","Asia","AS","Very High",14
+"Chile","CHL","America","LAC","Very High",13
+"Hungary","HUN","Europe",,"Very High",12
+"Kuwait","KWT","Asia","AS","Very High",12
+"Serbia","SRB","Europe","ECA","Very High",12
+"South Korea","KOR","Asia",,"Very High",11
+"Bulgaria","BGR","Europe",,"High",10
+"Bosnia and Herzegovina","BIH","Europe","ECA","High",10
+"Canada","CAN","America",,"Very High",10
+"Kazakhstan","KAZ","Asia","ECA","Very High",10
+"Estonia","EST","Europe",,"Very High",9
+"New Zealand","NZL","Oceania",,"Very High",9
+"Qatar","QAT","Asia","AS","Very High",9
+"France","FRA","Europe",,"Very High",8
+"Croatia","HRV","Europe",,"Very High",8
+"Lithuania","LTU","Europe",,"Very High",8
+"Portugal","PRT","Europe",,"Very High",8
+"Singapore","SGP","Asia","EAP","Very High",8
+"Germany","DEU","Europe",,"Very High",7
+"United Kingdom","GBR","Europe",,"Very High",7
+"North Macedonia","MKD","Europe","ECA","High",7
+"Slovenia","SVN","Europe",,"Very High",7
+"Turkmenistan","TKM","Asia","ECA","High",7
+"Australia","AUS","Oceania",,"Very High",6
+"Cyprus","CYP","Asia",,"Very High",6
+"Malta","MLT","Europe",,"Very High",6
+"Montenegro","MNE","Europe","ECA","Very High",6
+"Austria","AUT","Europe",,"Very High",5
+"Belgium","BEL","Europe",,"Very High",5
+"Switzerland","CHE","Europe",,"Very High",5
+"Ireland","IRL","Europe",,"Very High",5
+"Japan","JPN","Asia",,"Very High",5
+"Luxembourg","LUX","Europe",,"Very High",5
+"Netherlands","NLD","Europe",,"Very High",5
+"Slovakia","SVK","Europe",,"Very High",5
+"Denmark","DNK","Europe",,"Very High",4
+"Spain","ESP","Europe",,"Very High",4
+"Iceland","ISL","Europe",,"Very High",4
+"Sweden","SWE","Europe",,"Very High",4
+"United Arab Emirates","ARE","Asia","AS","Very High",3
+"Czechia","CZE","Europe",,"Very High",3
+"Finland","FIN","Europe",,"Very High",3
+"Greece","GRC","Europe",,"Very High",3
+"Israel","ISR","Asia",,"Very High",3
+"Belarus","BLR","Europe","ECA","Very High",2
+"Italy","ITA","Europe",,"Very High",2
+"Norway","NOR","Europe",,"Very High",2
+"Poland","POL","Europe",,"Very High",2
