@@ -68,3 +68,19 @@ Kaggle dataset reference: `iamsouravbanerjee/maternal-mortality-dataset`
 RMNCH means reproductive, maternal, newborn and child health. The RMNCH project uses the distributed `Maternal Mortality.csv` file as a maternal-mortality component of that wider agenda. The Kaggle description states that the source falls under the Creative Commons Attribution 3.0 IGO licence and lists the licence as other, specified in the description. The raw file is preserved unchanged in `data_raw/rmnch/`; the base-R pipeline is `scripts/03_kaggle_rmnch_analysis.R` and project outputs are under `data_clean/rmnch/` and `outputs/rmnch/`.
 
 The source contains country or territory metadata and maternal mortality ratio values from 1990 to 2021. It does not provide subnational RMNCH outcomes or direct reproductive, newborn and child-health indicators.
+
+## Kenya and East Africa immunization project source
+
+WHO and UNICEF immunization estimates
+
+UNICEF Data Warehouse SDMX API: <https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,GLOBAL_DATAFLOW,1.0/>
+
+API documentation: <https://data.unicef.org/sdmx-api-documentation/>
+
+The project uses the 2025 WHO/UNICEF Estimates of National Immunization Coverage revision. The raw CSV was retrieved with this query:
+
+`KEN+UGA+TZA+RWA+ETH+SOM+SSD+BDI+DJI+ERI.IM_DTP1+IM_DTP3+IM_MCV1+IM_MCV2.?startPeriod=2015&endPeriod=2025&format=csvfile`
+
+The query covers Kenya, Uganda, Tanzania, Rwanda, Ethiopia, Somalia, South Sudan, Burundi, Djibouti and Eritrea from 2015 to 2025. It retrieves DTP1, DTP3, MCV1 and MCV2 estimates. The raw response is preserved as `data_raw/immunization/east_africa_wuenic.csv`; the base-R pipeline is `scripts/04_open_immunization_data_story.R` and project outputs are under `data_clean/immunization/` and `outputs/immunization/`.
+
+WHO and UNICEF describe WUENIC as country-specific estimates based on country reports, finalized survey reports and published or grey literature, reviewed with consideration of potential biases and local expert views. The estimates are national and do not provide county or facility-level results.

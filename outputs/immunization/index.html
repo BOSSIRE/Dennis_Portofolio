@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kenya immunization data story — WHO/UNICEF open data</title><style>body{font-family:Arial,sans-serif;max-width:1000px;margin:40px auto;padding:0 20px;line-height:1.55;color:#18324b}h1,h2{color:#1b5e73}img{max-width:100%;height:auto;border:1px solid #ddd;margin:8px 0 20px}a{color:#1769aa}li{margin:.45rem 0}.note{background:#eef5f7;border-left:5px solid #c45a2a;padding:14px 18px}</style></head>
+<body>
+<h1>Kenya immunization data story</h1>
+<p>A public, reproducible base-R data story using the open WHO/UNICEF immunization data warehouse. It follows routine vaccination coverage from early doses to later doses and places Kenya within a selected East African comparison.</p>
+<div class="note"><strong>Story question:</strong> What can recent national immunization estimates tell us about continuity through the routine schedule, and what evidence should programme teams examine next?</div>
+<h2>The story in brief</h2>
+<p>In the 2025 WHO/UNICEF revision, Kenya's estimated DTP3 coverage is 88% and DTP1 coverage is 91%. MCV2 coverage is 81%. The difference between these indicators is a prompt for learning about continuity and access, not a precise dropout calculation because the doses are delivered at different points in the schedule.</p>
+<p>The East African comparison shows wide differences between countries. Rwanda and Uganda record high DTP3 coverage, while Somalia and South Sudan are lower. Later-dose measles coverage is lower than DTP3 in several countries, which raises questions about access, outreach, stock availability, recording quality and the experiences of families who do not complete the schedule.</p>
+<h2>Project files</h2>
+<ul><li><a href="../../scripts/04_open_immunization_data_story.R">R cleaning, quality checks, analysis and visualisation script</a></li><li><a href="../../data_raw/immunization/east_africa_wuenic.csv">Raw UNICEF SDMX CSV extract</a></li><li><a href="../../data_clean/immunization/east_africa_wuenic_clean.csv">Cleaned data</a></li><li><a href="data_quality_checks.csv">Quality checks</a> · <a href="analysis_report.md">Analysis report</a></li><li><a href="../../portfolio/learning-brief-open-immunization.md">Learning brief</a> · <a href="../../portfolio/data-quality-note-open-immunization.md">Data-quality note</a></li></ul>
+<h2>Visual evidence</h2>
+<p><img src="01_kenya_immunization_trends.png" alt="Kenya DTP1, DTP3, MCV1 and MCV2 estimated immunization coverage from 2015 to 2025"></p>
+<p><img src="02_east_africa_2025_dtp3_mcv2.png" alt="DTP3 and MCV2 estimated immunization coverage across selected East African countries in 2025"></p>
+</body></html>

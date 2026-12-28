@@ -1,7 +1,7 @@
 # Dennis Bosire Asuma | MEARL data portfolio
 
 [![R](https://img.shields.io/badge/analysis-R-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
-[![Kaggle-only](https://img.shields.io/badge/data-Kaggle--only-20BEFF?logo=kaggle&logoColor=white)](data_source.md)
+[![Open data](https://img.shields.io/badge/data-open%20sources-20BEFF?logo=databricks&logoColor=white)](data_source.md)
 [![Reproducible](https://img.shields.io/badge/workflows-reproducible-2E8B57)](scripts/)
 [![GitHub Pages](https://img.shields.io/badge/live-GitHub%20Pages-222?logo=github)](https://bossire.github.io/Dennis_Portofolio/)
 
@@ -45,9 +45,19 @@ A data story about maternal mortality using the public Kaggle **Maternal Mortali
 
 ![Kenya maternal mortality ratio compared with the SSA median](outputs/rmnch/01_kenya_vs_ssa_mmr_trend.png)
 
+### Kenya immunization data story
+
+A recent WHO/UNICEF open-data story about continuity through the routine immunization schedule. The project follows Kenya and selected East African countries from 2015 to 2025, using DTP1, DTP3, MCV1 and MCV2 estimates to turn coverage figures into questions about access, outreach, data quality and programme learning.
+
+**Portfolio outputs:** [visual report](outputs/immunization/index.html) · [analysis report](outputs/immunization/analysis_report.md) · [learning brief](portfolio/learning-brief-open-immunization.md) · [data-quality note](portfolio/data-quality-note-open-immunization.md) · [cleaned data](data_clean/immunization/east_africa_wuenic_clean.csv)
+
+**Reproduction:** `Rscript scripts/04_open_immunization_data_story.R`
+
+![Kenya routine immunization coverage trends](outputs/immunization/01_kenya_immunization_trends.png)
+
 ## What every project contains
 
-- Public Kaggle source files or documented download instructions
+- Public source files or documented API download instructions
 - Base-R cleaning and transformation code
 - Explicit quality checks for duplicates, missingness, ranges and scope
 - Reproducible tables and visualisations
@@ -62,13 +72,14 @@ Clone the repository, install R, then run the project script from the repository
 Rscript scripts/01_kaggle_kenya_poverty_analysis.R
 Rscript scripts/02_kaggle_wash_analysis.R
 Rscript scripts/03_kaggle_rmnch_analysis.R
+Rscript scripts/04_open_immunization_data_story.R
 ```
 
-Both workflows use base R. They read only the raw Kaggle files stored under `data_raw/` and write cleaned data, quality checks, reports and PNG visualisations to the repository.
+The workflows use base R. They read the raw public files stored under `data_raw/` and write cleaned data, quality checks, reports and PNG visualisations to the repository.
 
 ## Data and privacy statement
 
-This repository uses public Kaggle data only. It contains no private organisational data, beneficiary information or personally identifiable data. The provenance and scope of each source are documented in [`data_source.md`](data_source.md).
+This repository uses public open data only. It contains no private organisational data, beneficiary information or personally identifiable data. The provenance and scope of each source are documented in [`data_source.md`](data_source.md).
 
 ## Contact and professional focus
 

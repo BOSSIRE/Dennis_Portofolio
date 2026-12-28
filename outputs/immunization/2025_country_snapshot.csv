@@ -1,0 +1,41 @@
+"country","REF_AREA","indicator_name","value_pct"
+"Rwanda","RWA","MCV2",90
+"Eritrea","ERI","MCV2",89
+"Kenya","KEN","MCV2",81
+"Burundi","BDI","MCV2",80
+"Tanzania","TZA","MCV2",74
+"Ethiopia","ETH","MCV2",72
+"Uganda","UGA","MCV2",66
+"Djibouti","DJI","MCV2",58
+"Somalia","SOM","MCV2",31
+"South Sudan","SSD","MCV2",7
+"Eritrea","ERI","MCV1",93
+"Rwanda","RWA","MCV1",93
+"Uganda","UGA","MCV1",92
+"Burundi","BDI","MCV1",86
+"Tanzania","TZA","MCV1",84
+"Kenya","KEN","MCV1",80
+"Ethiopia","ETH","MCV1",77
+"Djibouti","DJI","MCV1",75
+"South Sudan","SSD","MCV1",72
+"Somalia","SOM","MCV1",61
+"Uganda","UGA","DTP3",97
+"Eritrea","ERI","DTP3",96
+"Rwanda","RWA","DTP3",95
+"Burundi","BDI","DTP3",89
+"Kenya","KEN","DTP3",88
+"Djibouti","DJI","DTP3",83
+"Tanzania","TZA","DTP3",83
+"Ethiopia","ETH","DTP3",81
+"South Sudan","SSD","DTP3",73
+"Somalia","SOM","DTP3",72
+"Eritrea","ERI","DTP1",98
+"Rwanda","RWA","DTP1",98
+"Uganda","UGA","DTP1",98
+"Kenya","KEN","DTP1",91
+"Burundi","BDI","DTP1",89
+"Tanzania","TZA","DTP1",87
+"Djibouti","DJI","DTP1",86
+"Ethiopia","ETH","DTP1",84
+"Somalia","SOM","DTP1",77
+"South Sudan","SSD","DTP1",76
