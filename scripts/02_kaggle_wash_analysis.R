@@ -120,16 +120,16 @@ dev.off()
 
 # Plain-text report generated from the same calculations.
 report <- c(
-  "# Kenya WASH access: reproducible analysis report", "",
+  "Kenya WASH access: reproducible analysis report", "",
   paste0("The Kaggle file contains ", nrow(wash), " rows and ", ncol(wash), " columns. The Kenya subset contains ", nrow(kenya), " annual rows from ", min(kenya$year), " to ", max(kenya$year), "."), "",
-  "## Findings", "",
+  "Findings", "",
   "- Safely managed drinking-water access has no Kenya observations in this Kaggle extract, so no Kenya change is calculated.",
   sprintf("- Safely managed sanitation changed by %.1f percentage points over the same observed period.", change$change_percentage_points[change$indicator == "Safely managed sanitation"]),
   sprintf("- Basic hygiene facility coverage changed by %.1f percentage points over the observed period.", change$change_percentage_points[change$indicator == "Basic hygiene facility"]),
   "- The final chart reports missingness directly because early years do not contain every indicator.", "",
-  "## Use for development and humanitarian planning", "",
+  "Use for development and humanitarian planning", "",
   "The series can support a first-pass discussion of service gaps, monitoring questions and trend direction. It cannot identify ASAL counties because the Kaggle file is national and regional rather than subnational. Programme teams should pair this portfolio exercise with an authorised, current county-level needs assessment before targeting resources.", "",
-  "## Reproduction", "",
+  "Reproduction", "",
   "Run `Rscript scripts/02_kaggle_wash_analysis.R` from the repository root. The script uses only base R and the Kaggle CSV stored in `data_raw/wash/`."
 )
 writeLines(report, file.path(out_dir, "analysis_report.md"))

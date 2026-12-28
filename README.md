@@ -54,11 +54,6 @@ A global maternal mortality analysis using the public Kaggle **Maternal Mortalit
 - A short development or humanitarian learning brief
 - A data-quality note that records limitations and interpretation boundaries
 
-## Publication sequence
-
-The portfolio is being developed in a weekly Monday sequence at 09:00 EAT. The public queue records the order and status of WASH, Reproductive, Maternal, Newborn and Child Health (RMNCH), ECDE, governance, climate/agriculture/food security, health policy and the existing poverty analysis refinement.
-
-
 ## Reproduce locally
 
 Clone the repository, install R, then run the project script from the repository root:
