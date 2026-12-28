@@ -35,9 +35,9 @@ A national trend analysis using the public Kaggle **Global WASH Access: Sanitati
 
 ![Kenya WASH service indicator trends](outputs/wash/01_kenya_wash_trends.png)
 
-### RMNCH maternal mortality
+### Reproductive, Maternal, Newborn and Child Health (RMNCH) maternal mortality
 
-A global maternal mortality analysis using the public Kaggle **Maternal Mortality Dataset**. The project compares Kenya with the Sub-Saharan Africa median and describes differences across broad UNDP regions and human-development groups.
+A global maternal mortality analysis using the public Kaggle **Maternal Mortality Dataset**. RMNCH means reproductive, maternal, newborn and child health; this specific dataset measures maternal mortality only, so it is used as one entry point for a broader RMNCH evidence discussion. The project compares Kenya with the Sub-Saharan Africa median and describes differences across broad UNDP regions and human-development groups.
 
 **Portfolio outputs:** [visual report](outputs/rmnch/index.html) · [analysis report](outputs/rmnch/analysis_report.md) · [learning brief](portfolio/learning-brief-kaggle-rmnch.md) · [data-quality note](portfolio/data-quality-note-kaggle-rmnch.md) · [cleaned data](data_clean/rmnch/rmnch_maternal_mortality_long_clean.csv)
 
@@ -56,7 +56,7 @@ A global maternal mortality analysis using the public Kaggle **Maternal Mortalit
 
 ## Publication sequence
 
-The portfolio is being developed in a weekly Monday sequence at 09:00 EAT. The public queue records the order and status of WASH, RMNCH, ECDE, governance, climate/agriculture/food security, health policy and the existing poverty analysis refinement.
+The portfolio is being developed in a weekly Monday sequence at 09:00 EAT. The public queue records the order and status of WASH, Reproductive, Maternal, Newborn and Child Health (RMNCH), ECDE, governance, climate/agriculture/food security, health policy and the existing poverty analysis refinement.
 
 
 ## Reproduce locally

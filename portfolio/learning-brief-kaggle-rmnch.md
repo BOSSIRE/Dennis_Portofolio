@@ -1,8 +1,8 @@
-# Learning brief: maternal mortality patterns in a Kaggle-only RMNCH portfolio
+# Learning brief: maternal mortality patterns in a Kaggle-only Reproductive, Maternal, Newborn and Child Health (RMNCH) portfolio
 
 ## Decision question
 
-What does the Kaggle maternal mortality series show about long-run RMNCH inequality, and what should a programme or MEARL team ask before using it for planning?
+What does the Kaggle maternal mortality series show about long-run Reproductive, Maternal, Newborn and Child Health (RMNCH) inequality, and what should a programme or MEARL team ask before using it for planning?
 
 ## What the data shows
 
@@ -14,7 +14,7 @@ Across the UNDP developing-region codes, the 2021 median is 396.5 for SSA, 140 f
 
 ## Learning for MEARL practice
 
-A long-run indicator can help a team frame questions about equity, trend direction and the scale of RMNCH challenges. Group medians make broad differences visible, but they do not explain how change happened.
+A long-run indicator can help a team frame questions about equity, trend direction and the scale of Reproductive, Maternal, Newborn and Child Health (RMNCH) challenges. This dataset measures maternal mortality only, so it is one entry point rather than a complete picture of RMNCH. Group medians make broad differences visible, but they do not explain how change happened.
 
 The series is country-level. It does not identify county, facility, wealth, age, disability, refugee or pastoralist differences. It also measures maternal mortality only. It does not directly measure newborn survival, child health, reproductive choice, service quality, respectful care or access barriers.
 

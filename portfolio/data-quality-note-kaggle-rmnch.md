@@ -23,6 +23,6 @@ The long table contains 352 missing maternal mortality values and 1,408 missing 
 
 ## Interpretation limits
 
-The dataset is country or territory level. Maternal mortality ratio is an outcome indicator, not a complete RMNCH service-quality measure. The data does not show causes, programme exposure, subnational differences, uncertainty intervals, denominator quality, reporting completeness or the experiences of different population groups.
+The dataset is country or territory level. RMNCH means reproductive, maternal, newborn and child health; maternal mortality ratio is one outcome indicator and not a complete RMNCH service-quality measure. The data does not show reproductive, newborn or child-health outcomes, causes, programme exposure, subnational differences, uncertainty intervals, denominator quality, reporting completeness or the experiences of different population groups.
 
 Group medians are descriptive comparisons. They do not establish causality, rank programme performance, or replace a current national or subnational needs assessment.

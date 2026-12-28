@@ -1,6 +1,6 @@
-# RMNCH maternal mortality: reproducible analysis report
+# Reproductive, Maternal, Newborn and Child Health (RMNCH): maternal mortality
 
-The Kaggle file contains 195 country or territory records, 39 columns and annual maternal mortality ratio values from 1990 to 2021.
+RMNCH means reproductive, maternal, newborn and child health. This project uses a maternal-mortality dataset as one part of that wider agenda. The Kaggle file contains 195 country or territory records, 39 columns and annual maternal mortality ratio values from 1990 to 2021.
 
 ## Findings
 
@@ -11,7 +11,7 @@ The Kaggle file contains 195 country or territory records, 39 columns and annual
 
 ## Use for development and humanitarian planning
 
-The analysis can support a first evidence conversation about maternal-health inequities, trend direction and questions for RMNCH programming. It cannot explain why a country moved, identify subnational gaps, measure newborn or child outcomes directly, or substitute for a current country or county needs assessment.
+The analysis can support a first evidence conversation about maternal-health inequities, trend direction and questions for Reproductive, Maternal, Newborn and Child Health (RMNCH) programming. Because the source measures maternal mortality only, it cannot measure reproductive, newborn or child outcomes directly. It also cannot explain why a country moved, identify subnational gaps, or substitute for a current country or county needs assessment.
 
 ## Reproduction
 
