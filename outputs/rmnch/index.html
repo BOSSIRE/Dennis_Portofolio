@@ -3,11 +3,15 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RMNCH maternal mortality — Kaggle-only R portfolio</title><style>body{font-family:Arial,sans-serif;max-width:1000px;margin:40px auto;padding:0 20px;line-height:1.55;color:#18324b}h1,h2{color:#1b5e73}img{max-width:100%;height:auto;border:1px solid #ddd;margin:8px 0 20px}a{color:#1769aa}li{margin:.45rem 0}.note{background:#eef5f7;border-left:5px solid #c45a2a;padding:14px 18px}</style></head>
 <body>
 <h1>Reproductive, Maternal, Newborn and Child Health (RMNCH): maternal mortality</h1>
-<p>A public, reproducible base-R analysis using only the Kaggle <a href="https://www.kaggle.com/datasets/iamsouravbanerjee/maternal-mortality-dataset">Maternal Mortality Dataset</a>. RMNCH is short for reproductive, maternal, newborn and child health. This project uses maternal mortality as one part of that wider health agenda.</p>
+<p>A public, reproducible data story using base R and only the Kaggle <a href="https://www.kaggle.com/datasets/iamsouravbanerjee/maternal-mortality-dataset">Maternal Mortality Dataset</a>. RMNCH is short for reproductive, maternal, newborn and child health. This project uses maternal mortality as one part of that wider health agenda.</p>
 <div class="note"><strong>Scope:</strong> The source is country and territory level and measures maternal mortality only. It supports a broad RMNCH evidence conversation, but it does not identify county, facility or population-group differences and does not directly measure reproductive, newborn or child-health outcomes.</div>
+<h2>Story at a glance</h2>
+<p>Kenya’s maternal mortality ratio falls from 728 deaths per 100,000 live births in 1990 to 342 in 2021 in this extract. The Sub-Saharan Africa median also falls, from 769 to 396.5. The direction is encouraging, but the remaining gap shows why progress must be examined alongside inequality and access.</p>
+<h2>Why the evidence matters</h2>
+<p>The comparisons help a programme or MEARL team ask better questions: which groups remain most at risk, where is the continuum of care weakest, and are improvements reaching people who are remote, displaced, young or living with disabilities? The charts are a starting point for learning, not a ranking of programme performance.</p>
 <h2>Outputs</h2>
 <ul><li><a href="../../scripts/03_kaggle_rmnch_analysis.R">R cleaning, quality checks, analysis and visualisation script</a></li><li><a href="../../data_clean/rmnch/rmnch_maternal_mortality_long_clean.csv">Cleaned long-format data</a></li><li><a href="data_quality_checks.csv">Quality checks</a> · <a href="analysis_report.md">Analysis report</a></li><li><a href="../../portfolio/learning-brief-kaggle-rmnch.md">Learning brief</a> · <a href="../../portfolio/data-quality-note-kaggle-rmnch.md">Data-quality note</a></li></ul>
-<h2>Visualisations</h2>
+<h2>Visual evidence</h2>
 <p><img src="01_kenya_vs_ssa_mmr_trend.png" alt="Kenya maternal mortality ratio compared with the Sub-Saharan Africa median from 1990 to 2021"></p>
 <p><img src="02_region_median_mmr_1990_2021.png" alt="Regional median maternal mortality ratios in 1990 and 2021"></p>
 <p><img src="03_hdi_group_median_mmr_2021.png" alt="2021 median maternal mortality ratio by human-development group"></p>

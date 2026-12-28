@@ -1,30 +1,36 @@
-Learning brief: maternal mortality patterns in a Kaggle-only Reproductive, Maternal, Newborn and Child Health (RMNCH) portfolio
+Learning brief: a data story about maternal mortality and RMNCH
 
 Decision question
 
-What does the Kaggle maternal mortality series show about long-run Reproductive, Maternal, Newborn and Child Health (RMNCH) inequality, and what should a programme or MEARL team ask before using it for planning?
+What can a long-run maternal mortality series tell a programme or MEARL team about change and inequality, and what additional evidence is needed before acting on it?
 
-What the data shows
+The context
 
-The file contains 195 country or territory records with maternal mortality ratio values from 1990 to 2021. The indicator is maternal deaths per 100,000 live births.
+Reproductive, Maternal, Newborn and Child Health (RMNCH) is a broad agenda. This project focuses on one important outcome within it: maternal mortality. The purpose is not to present one indicator as a complete picture of health, but to show how a historical dataset can help a team frame a more useful programme conversation.
 
-Kenya’s value falls from 728 in 1990 to 342 in 2021 in this extract. The median for countries coded to Sub-Saharan Africa falls from 769 to 396.5 over the same period. Kenya’s 2021 value is below the SSA median, while remaining high in absolute terms compared with the levels shown for higher-development groups.
+The evidence
 
-Across the UNDP developing-region codes, the 2021 median is 396.5 for SSA, 140 for South Asia, 80 for East Asia and the Pacific, 67 for Latin America and the Caribbean, 40 for Arab States and 17 for Europe and Central Asia. The 2021 median is 480 for the low human-development group and 8 for the very-high group.
+The Kaggle file contains 195 country or territory records with annual maternal mortality ratio values from 1990 to 2021. Kenya’s value falls from 728 deaths per 100,000 live births in 1990 to 342 in 2021 in this extract. The Sub-Saharan Africa median falls from 769 to 396.5 over the same period.
 
-Learning for MEARL practice
+The 2021 comparison also shows a wide development-group gap. The median is 480 for the low human-development group and 8 for the very-high human-development group. The comparison does not explain why these differences exist, but it shows why national progress and continuing inequality must be considered together.
 
-A long-run indicator can help a team frame questions about equity, trend direction and the scale of Reproductive, Maternal, Newborn and Child Health (RMNCH) challenges. This dataset measures maternal mortality only, so it is one entry point rather than a complete picture of RMNCH. Group medians make broad differences visible, but they do not explain how change happened.
+The meaning for MEARL practice
 
-The series is country-level. It does not identify county, facility, wealth, age, disability, refugee or pastoralist differences. It also measures maternal mortality only. It does not directly measure newborn survival, child health, reproductive choice, service quality, respectful care or access barriers.
+The central learning is that a positive trend can still leave important questions unanswered. A lower national or regional figure does not tell us which counties, facilities or population groups face the greatest risk. It does not show whether services are accessible, respectful, good quality or trusted by communities.
 
-Questions for programme teams
+A useful MEARL response is therefore to treat this analysis as a signal for further learning. Teams can combine it with current subnational data, facility records, community feedback and qualitative work to understand where the largest gaps remain and what programme adaptation may be required.
 
-- Which groups and locations are experiencing the highest risk within the country average?
-- Which parts of the continuum of care are weakest: contraception, antenatal care, skilled birth attendance, emergency obstetric care, postnatal care or referral?
-- How will a programme monitor respectful care, informed choice and community feedback alongside mortality indicators?
-- Which results are expected within the programme period, and which require longer-term system change?
-- How will the team test whether improvements reach adolescents, people with disabilities, displaced communities and remote households?
+Questions to take forward
+
+- Which counties and population groups are hidden by the national average?
+- Which parts of the continuum of care need the most attention: contraception, antenatal care, skilled birth attendance, emergency obstetric care, postnatal care or referral?
+- Are improvements reaching adolescents, people with disabilities, displaced communities and remote households?
+- How will programmes monitor respectful care, informed choice and community feedback alongside mortality indicators?
+- Which changes can reasonably be expected during the programme period, and which require longer-term system change?
+
+Limits of the story
+
+The dataset is country or territory level and measures maternal mortality only. It does not directly measure reproductive, newborn or child-health outcomes. It does not identify county, facility, wealth, age, disability, refugee or pastoralist differences, and it does not establish causality or programme impact. It should support questions and learning, not replace a current needs assessment.
 
 Reproduction
 

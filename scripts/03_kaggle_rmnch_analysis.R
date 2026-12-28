@@ -152,14 +152,16 @@ kenya_1990 <- kenya$mmr[kenya$year == 1990][1]
 kenya_2021 <- kenya$mmr[kenya$year == 2021][1]
 report <- c(
   "Reproductive, Maternal, Newborn and Child Health (RMNCH): maternal mortality", "",
-  paste0("RMNCH means reproductive, maternal, newborn and child health. This project uses a maternal-mortality dataset as one part of that wider agenda. The Kaggle file contains ", nrow(raw), " country or territory records, ", ncol(raw), " columns and annual maternal mortality ratio values from 1990 to 2021."), "",
-  "Findings", "",
-  paste0("- Kenya's maternal mortality ratio is ", kenya_1990, " in 1990 and ", kenya_2021, " in 2021 in this extract."),
-  paste0("- Kenya's 2021 value is compared with the median for countries coded to the UNDP Sub-Saharan Africa region (SSA), using the same Kaggle file."),
-  "- Regional and development-group medians show how country-level estimates are distributed across broad groupings in the dataset.",
-  "- The latest-year ranking is descriptive and should not be read as a causal evaluation of health systems or programmes.", "",
-  "Use for development and humanitarian planning", "",
-  "The analysis can support a first evidence conversation about maternal-health inequities, trend direction and questions for Reproductive, Maternal, Newborn and Child Health (RMNCH) programming. Because the source measures maternal mortality only, it cannot measure reproductive, newborn or child outcomes directly. It also cannot explain why a country moved, identify subnational gaps, or substitute for a current country or county needs assessment.", "",
+  paste0("Story focus: RMNCH means reproductive, maternal, newborn and child health. This project uses maternal mortality as one part of that wider agenda. The story asks what a long-run series can reveal about change, inequality and the questions that development and humanitarian teams should ask next. The Kaggle file contains ", nrow(raw), " country or territory records, ", ncol(raw), " columns and annual maternal mortality ratio values from 1990 to 2021."), "",
+  "Why this matters", "",
+  "A national average can hide important differences between places and groups. Looking at the direction of change and comparing Kenya with broader regional and development-group patterns can help teams identify where more detailed evidence is needed. It cannot, on its own, explain the causes of maternal deaths or show whether a specific programme worked.", "",
+  "What the evidence says", "",
+  paste0("Kenya's maternal mortality ratio falls from ", kenya_1990, " deaths per 100,000 live births in 1990 to ", kenya_2021, " in 2021 in this extract."),
+  "The wider comparison shows a persistent gap between development groups. These figures do not explain the gap, but they make the scale of inequality visible and create a basis for better questions about access, quality, referral systems, respectful care and wider social conditions.", "",
+  "What the story means for programmes", "",
+  "The evidence suggests progress over time, but progress should not be treated as the end of the story. A programme team can use this analysis to ask which counties and population groups remain most at risk, where the continuum of care is weakest, and whether improvements are reaching adolescents, people with disabilities, displaced communities and remote households.", "",
+  "What this data cannot tell us", "",
+  "The source is country-level and measures maternal mortality only. It does not directly measure reproductive, newborn or child-health outcomes, identify subnational differences, establish causality or replace a current needs assessment.", "",
   "Reproduction", "",
   "Run `Rscript scripts/03_kaggle_rmnch_analysis.R` from the repository root. The script uses base R and the Kaggle CSV stored in `data_raw/rmnch/`."
 )

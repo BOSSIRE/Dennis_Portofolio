@@ -37,7 +37,7 @@ A national trend analysis using the public Kaggle **Global WASH Access: Sanitati
 
 ### Reproductive, Maternal, Newborn and Child Health (RMNCH) maternal mortality
 
-A global maternal mortality analysis using the public Kaggle **Maternal Mortality Dataset**. RMNCH means reproductive, maternal, newborn and child health; this specific dataset measures maternal mortality only, so it is used as one entry point for a broader RMNCH evidence discussion. The project compares Kenya with the Sub-Saharan Africa median and describes differences across broad UNDP regions and human-development groups.
+A data story about maternal mortality using the public Kaggle **Maternal Mortality Dataset**. RMNCH means reproductive, maternal, newborn and child health; this specific dataset measures maternal mortality only, so it is used as one entry point for a broader RMNCH evidence discussion. The story connects Kenya’s long-run trend and wider development-group differences to practical questions about equity, access, quality and programme learning.
 
 **Portfolio outputs:** [visual report](outputs/rmnch/index.html) · [analysis report](outputs/rmnch/analysis_report.md) · [learning brief](portfolio/learning-brief-kaggle-rmnch.md) · [data-quality note](portfolio/data-quality-note-kaggle-rmnch.md) · [cleaned data](data_clean/rmnch/rmnch_maternal_mortality_long_clean.csv)
 
